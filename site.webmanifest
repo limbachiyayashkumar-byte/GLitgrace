@@ -1,0 +1,15 @@
+{
+ "name": "GlitGrace",
+ "short_name": "GlitGrace",
+ "start_url": "/",
+ "display": "browser",
+ "background_color": "#DCE5FF",
+ "theme_color": "#2036FF",
+ "icons": [
+  {
+   "src": "/img/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
